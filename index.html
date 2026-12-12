@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>新「蘇」決戰 之 詞上最強V.S</title>
+<link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--ink:#10161a;--dai:#244a52;--gold:#d8b46a;--red:#b8372b;--paper:#eadfc4}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"LXGW WenKai TC","KaiTi",serif;color:var(--paper);background:var(--ink);min-height:100vh;overflow-x:hidden}
+#bg{position:fixed;inset:0;width:100%;height:100%;z-index:-2}
+.mist{animation:drift 18s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translateX(80px)}}
+.petal{position:fixed;top:-20px;width:10px;height:8px;border-radius:80% 0;background:#e89a93;opacity:.7;pointer-events:none;z-index:-1;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(120px,110vh) rotate(540deg)}}
+main{max-width:1000px;margin:auto;padding:14px;text-align:center}
+h1{font-size:clamp(28px,6vw,58px);color:var(--gold);text-shadow:0 4px 14px #000;margin:12vh 0 30px;letter-spacing:3px}
+h2{color:var(--gold);margin:14px}
+button{font:700 17px "LXGW WenKai TC",serif;color:var(--paper);background:linear-gradient(#a63b2f,#6d1d18);border:1px solid var(--gold);box-shadow:0 0 0 3px #10161a,0 0 0 4px #d8b46a66,0 8px 16px #0008;padding:9px 20px;margin:7px;border-radius:4px;cursor:pointer;transition:.2s}
+button:hover:not(:disabled),button:focus-visible{transform:translateY(-3px);filter:brightness(1.25)}
+button:disabled{opacity:.4;cursor:default}
+.row{display:flex;justify-content:center;flex-wrap:wrap;gap:12px}
+.panel{background:linear-gradient(160deg,#244a52e8,#10161aee);border:2px double var(--gold);border-radius:6px;padding:12px;box-shadow:0 10px 24px #0009}
+.hero{width:260px;cursor:pointer;transition:.2s}
+.hero:hover{transform:translateY(-6px);box-shadow:0 0 24px #d8b46a88}
+.seal{display:inline-block;background:var(--red);color:#fff;font-size:26px;padding:5px 9px;border:2px solid #f3d6c0;border-radius:5px;transform:rotate(-4deg)}
+.p{flex:1;min-width:150px;font-size:15px;line-height:1.7}
+.on{box-shadow:0 0 22px var(--gold);border-style:solid}
+.bar{height:7px;background:#0008;border-radius:4px;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--red),var(--gold))}
+#log{height:110px;overflow-y:auto;margin:12px 0;font-size:15px;line-height:1.7}
+.card{width:112px;height:164px;padding:10px 6px;margin:0;color:#241b12;background:radial-gradient(#0000 55%,#8a6a3a55),repeating-linear-gradient(95deg,#eadfc4 0 3px,#e4d6b6 3px 5px);border:3px solid #8f6f35;outline:1px solid var(--gold);display:flex;align-items:center;justify-content:center;flex-direction:column}
+.card span{writing-mode:vertical-rl;max-height:138px;font-size:17px;letter-spacing:2px}
+.card.item{background:linear-gradient(#8d2c22,#4a1410);color:var(--paper)}
+.card.item span{writing-mode:horizontal-tb;font-size:20px}
+.card small{font-size:12px;margin-top:10px;line-height:1.4;font-weight:400}
+.card.sel{transform:translateY(-12px);box-shadow:0 0 20px var(--gold)}
+#modal{position:fixed;inset:0;background:#000b;display:none;align-items:center;justify-content:center;padding:16px;z-index:5}
+#modal .panel{max-width:440px;text-align:center}
+.story{max-width:700px;margin:auto;text-align:left;line-height:2;font-size:17px;color:#241b12;background:var(--paper);border:6px double #8f6f35;padding:22px;white-space:pre-line}
+@media(max-width:600px){.card{width:94px;height:150px}.p{min-width:105px;padding:7px;font-size:13px}}
+@media(prefers-reduced-motion:reduce){.petal,.mist{animation:none}.petal{display:none}}
+</style>
+</head>
+<body>
+<svg id="bg" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice">
+<defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#0c1519"/><stop offset="1" stop-color="#2c5058"/></linearGradient><filter id="b"><feGaussianBlur stdDeviation="14"/></filter></defs>
+<rect width="800" height="500" fill="url(#s)"/>
+<circle cx="640" cy="90" r="46" fill="#f2dfae"/>
+<path d="M0 330L90 210 150 280 250 160 350 300 450 220 560 320 680 190 800 300V500H0Z" fill="#2a4d56" opacity=".7"/>
+<g class="mist" filter="url(#b)" fill="#cfdcd8" opacity=".22"><ellipse cx="200" cy="320" rx="260" ry="26"/><ellipse cx="620" cy="350" rx="240" ry="22"/></g>
+<path d="M0 400Q100 290 190 370T400 390Q520 300 620 380T800 360V500H0Z" fill="#17313a"/>
+<g fill="#0b1114"><path d="M560 348Q600 340 615 315Q630 340 670 348ZM575 348h6v40h-6ZM649 348h6v40h-6ZM565 386h100v7H565Z"/><path d="M0 470Q200 420 420 480T800 450V500H0Z"/></g>
+<g stroke="#08100f" stroke-width="7" fill="none"><path d="M30 500Q40 300 25 140M70 500Q65 360 90 230M765 500Q750 350 775 200"/></g>
+<path fill="#08100f" d="M27 170l60 20-55-5zM28 230l-40 30 38-18zM82 270l55 8-52 8zM770 240l-62 18 60-6zM760 320l-50 35 52-24z"/>
+</svg>
+<main id="app"></main>
+<div id="modal"><div class="panel"></div></div>
+<script>
+const N=["蘇軾","蘇洵","蘇轍"];
+const POEMS=[["題西林壁","三十年前，我是風流帥","十年生死兩茫茫","石鐘山記","超然臺記","花影","萬山"],["答二任","我將往問，安所處我","遊陵雲寺","藤樽","嘉祐集","答張子立見寄","我客至止"],["松菊半摧禿","除日","幽蘭花","武昌九曲亭記","黃州快哉亭記","詠竹二首","大雪三絕句"]];
+const ITEMS=[["加分","下回合可出四張"],["恩詔","全員重抽，各多一張"],["路引","指定一人目標加一"],["偷天換日","隨機互換一張牌"],["變法","與一人互換手牌"]];
+const SKILL=[["流放","得一張蘇軾牌；至你下回合前，他人出牌不計分",2],["一家之主","撤回蘇軾或蘇轍該回合出的詩詞",4],["文定","隨機棄三張，抽四張",4]];
+let P,deck,pile,turn,me,over,exile,logs,sel=null,done=null,mode="";
+const $=s=>document.querySelector(s),app=$("#app");
+const wait=t=>new Promise(r=>setTimeout(r,t));
+const rnd=n=>Math.random()*n|0;
+const shuffle=a=>{for(let i=a.length-1;i>0;i--){let j=rnd(i+1);[a[i],a[j]]=[a[j],a[i]]}return a};
+const name=p=>N[p.id]+(p.id==me?"（你）":"");
+const log=t=>{logs.unshift(t);render()};
+function draw(p,n=1){while(n--){if(!deck.length)deck=shuffle(pile.splice(0));if(deck.length)p.hand.push(deck.pop())}}
+function ask(title,opts){return new Promise(r=>{const m=$("#modal"),b=m.firstChild;b.innerHTML=`<h2>${title}</h2>`;opts.forEach(([t,v])=>{const e=document.createElement("button");e.textContent=t;e.onclick=()=>{m.style.display="none";r(v)};b.append(e)});m.style.display="flex"})}
+function home(){app.innerHTML=`<h1>新「蘇」決戰<br>之 詞上最強V.S</h1><button onclick="choose()">遊戲開始</button><button onclick="rules()">玩法簡介</button>`}
+function rules(){ask("玩法簡介",[["知道了",0]]);$("#modal h2").insertAdjacentHTML("afterend","<p style='text-align:left;line-height:1.9'>只能打出自己角色的詩詞卡或道具卡，卡面不標作者。出錯則目標加一（上限十五）並結束回合。回合開始抽一張，出牌後補一張，每回合最多出兩張。棄一張牌可補一張並立即結束回合。回合結束時手牌上限五張。先完成十二張者勝。</p>")}
+function choose(){app.innerHTML=`<h2>選擇角色</h2><div class="row">${N.map((n,i)=>`<div class="panel hero" tabindex="0" role="button" onclick="start(${i})" onkeydown="if(event.key=='Enter')start(${i})"><div class="seal">${n}</div><h2>${SKILL[i][0]}</h2><p>${SKILL[i][1]}</p><p>冷卻 ${SKILL[i][2]} 回合</p></div>`).join("")}</div>`}
+function start(i){me=i;deck=[];POEMS.forEach((l,o)=>l.forEach(t=>deck.push({t,o},{t,o})));ITEMS.forEach((x,k)=>deck.push({t:x[0],o:-1,k},{t:x[0],o:-1,k}));shuffle(deck);pile=[];logs=["戰局開啟，請出招。"];over=false;exile=null;turn=0;sel=null;mode="";P=[0,1,2].map(k=>({id:(i+k)%3,hand:[],score:0,goal:12,cd:0,bonus:false,last:[],played:0,limit:2}));P.forEach(p=>draw(p,5));run()}
+function render(){if(over)return;const h=P[0],mine=turn==0&&done&&!mode;
+app.innerHTML=`<div class="row">${P.map((p,i)=>`<div class="panel p ${i==turn?"on":""}"><div class="seal">${N[p.id]}</div><div>${i?"對手":"你"}｜手牌 ${p.hand.length}</div><b>完成 ${p.score} / ${p.goal}</b><div class="bar"><i style="width:${p.score/p.goal*100}%"></i></div><div>${SKILL[p.id][0]}：${p.cd?"冷卻 "+p.cd:"可用"}</div></div>`).join("")}</div>
+<div class="panel" id="log">${logs.join("<br>")}</div>
+<p>${mode=="drop"?`手牌超過上限，請點選棄置 ${h.hand.length-5} 張`:mine?`你的回合｜已出 ${h.played} / ${h.limit}`:"對手思索中……"}｜牌庫 ${deck.length}</p>
+<div class="row" style="padding-top:14px">${h.hand.map((c,i)=>`<button class="card ${c.o<0?"item":""} ${sel==i?"sel":""}" onclick="pick(${i})"><span>${c.t}</span>${c.o<0?`<small>${ITEMS[c.k][1]}</small>`:""}</button>`).join("")}</div>
+<div>${mine?`<button onclick="act('play')" ${sel==null||h.played>=h.limit?"disabled":""}>出牌</button><button onclick="act('toss')" ${sel==null?"disabled":""}>棄牌並結束</button>${h.id!=1?`<button onclick="act('skill')" ${h.cd?"disabled":""}>${SKILL[h.id][0]}</button>`:""}<button onclick="act('end')">結束回合</button>`:""}<button onclick="quit()">離開</button></div>`}
+async function quit(){if(await ask("確定離開本局？",[["離開",1],["繼續",0]])){over=true;done=null;home()}}
+function pick(i){if(mode=="drop"){pile.push(...P[0].hand.splice(i,1));if(P[0].hand.length<=5){mode="";const r=done;done=null;r()}render()}else if(done){sel=sel==i?null:i;render()}}
+async function target(p){const o=P.filter(x=>x!=p);if(p==P[0])return ask("指定對象",o.map(x=>[N[x.id],x]));return o.sort((a,b)=>b.score-a.score)[0]}
+async function play(p,i){const c=p.hand.splice(i,1)[0],g=P;pile.push(c);p.played++;
+if(c.o>=0){if(c.o!=p.id){p.goal=Math.min(15,p.goal+1);log(`✘ ${name(p)}誤出〈${c.t}〉，目標加一，回合結束。`);return false}
+if(exile&&exile!=p)log(`${name(p)}出〈${c.t}〉，受「流放」影響不計分。`);else{p.score++;p.last.push(c);log(`✔ ${name(p)}吟出〈${c.t}〉！`)}}
+else{log(`${name(p)}使用【${c.t}】`);
+if(c.k==0)p.bonus=true;
+if(c.k==1){const n=g.map(x=>x.hand.length);g.forEach(x=>deck.push(...x.hand.splice(0)));shuffle(deck);g.forEach((x,j)=>draw(x,n[j]+1))}
+if(c.k==2){const t=await target(p);t.goal=Math.min(15,t.goal+1);log(`${name(t)}的目標變為 ${t.goal}`)}
+if(c.k==3){const t=g.filter(x=>x!=p)[rnd(2)];if(p.hand.length&&t.hand.length){const a=rnd(p.hand.length),b=rnd(t.hand.length);[p.hand[a],t.hand[b]]=[t.hand[b],p.hand[a]];log(`與${name(t)}互換了一張牌`)}}
+if(c.k==4){const t=await target(p);[p.hand,t.hand]=[t.hand,p.hand];log(`與${name(t)}互換手牌`)}}
+draw(p);render();return true}
+function skill(p){p.cd=SKILL[p.id][2]+1;
+if(p.id==0){exile=p;let from=[deck,pile].find(a=>a.some(c=>c.o==0));if(from)p.hand.push(from.splice(from.findIndex(c=>c.o==0),1)[0])}
+if(p.id==2){for(let n=0;n<3&&p.hand.length;n++)pile.push(...p.hand.splice(rnd(p.hand.length),1));draw(p,4)}
+log(`✦ ${name(p)}發動「${SKILL[p.id][0]}」`)}
+function recall(x,t){x.cd=5;t.last.forEach(c=>{for(const a of[pile,deck]){const j=a.indexOf(c);if(j>=0){t.hand.push(...a.splice(j,1));t.score--;break}}});t.last=[];log(`✦ ${name(x)}以「一家之主」撤回${name(t)}的詩詞！`)}
+async function act(a){const p=P[0],r=done;if(!r)return;done=null;let end=false;
+if(a=="play"){const i=sel;sel=null;end=!await play(p,i)}
+if(a=="toss"){pile.push(...p.hand.splice(sel,1));draw(p);log("你棄一張、補一張。");end=true}
+if(a=="skill"){sel=null;skill(p)}
+if(a=="end")end=true;
+if(over)return;
+if(!end&&!p.hand.length){draw(p);log("手牌用盡，抽一張並結束回合。");end=true}
+if(end){sel=null;r()}else{done=r;render()}}
+async function ai(p){await wait(900);if(over)return;
+if(!p.cd&&p.id!=1){skill(p);await wait(700)}
+while(!over&&p.played<p.limit){let i=p.hand.findIndex(c=>c.o==p.id);if(i<0)i=p.hand.findIndex(c=>c.o<0);if(Math.random()<.06){const w=p.hand.findIndex(c=>c.o>=0&&c.o!=p.id);if(w>=0)i=w}if(i<0)break;const ok=await play(p,i);await wait(900);if(!ok)return}
+if(!over&&!p.played&&p.hand.length){const j=p.hand.findIndex(c=>c.o!=p.id);pile.push(...p.hand.splice(Math.max(j,0),1));draw(p);log(`${name(p)}棄牌換牌。`)}}
+async function run(){const game=P,dead=()=>over||game!=P;
+while(!dead()){const p=P[turn];if(exile==p)exile=null;if(p.cd)p.cd--;p.played=0;p.last=[];p.limit=p.bonus?4:2;p.bonus=false;
+const empty=!p.hand.length;draw(p);
+if(empty)log(`${name(p)}手牌為零，抽一張並結束回合。`);
+else if(turn==0)await new Promise(r=>{done=r;render()});
+else{render();await ai(p)}
+if(dead())return;
+if(p.hand.length>5){if(turn==0){await new Promise(r=>{done=r;mode="drop";render()})}else while(p.hand.length>5){const j=p.hand.findIndex(c=>c.o>=0&&c.o!=p.id);pile.push(...p.hand.splice(Math.max(j,0),1))}}
+if(dead())return;
+if(p.last.length&&p.id!=1){const x=P.find(y=>y.id==1);if(!x.cd){if(x==P[0]){if(await ask(`${N[p.id]}本回合出了 ${p.last.length} 首詩詞，發動「一家之主」撤回？`,[["撤回",1],["保留",0]]))recall(x,p)}else if(p.last.length>1||p.score>=p.goal-3)recall(x,p)}}
+if(dead())return;
+if(p.score>=p.goal)return win(p);
+turn=(turn+1)%3;render();await wait(300)}}
+function win(p){over=true;done=null;const su=`在神作發動前的41秒內，新蘇戰場再次響起了蘇軾的吟唱。 “貶謫”“黃州”“惠州儋州”“千古流傳”，父親與弟弟明白自己再也沒有任何機會阻止神作的誕生了，無限制的詞作如同核爆一般在新蘇戰場亮起沖天的光芒，眾人的質疑聲在蘇軾詞中灰飛煙滅，廢墟中，全力護住自己的父子二人，無力地靠在殘破的建築上支撐身體，決定性的一擊，只是其即興創作，「看來完成得還算不錯」五條悟在「神作」發動前的短短41秒內見招拆招，完成了數個幾乎可以編入教科書的隨機應變操作。
+「也就是說……」「沒錯，是蘇東坡贏了！」
+最強的戰績，銘刻於新蘇戰場！`;
+app.innerHTML=`<h2><span class="seal">勝</span> ${name(p)}獲勝</h2><div class="story">${p.id==0?su:`筆落驚風雨，${N[p.id]}率先完成 ${p.score} 篇。\n最強的戰績，銘刻於新蘇戰場！`}</div><button onclick="choose()">再戰一局</button><button onclick="home()">回到首頁</button>`}
+for(let i=0;i<18;i++){const e=document.createElement("i");e.className="petal";e.style.cssText=`left:${rnd(100)}%;animation-duration:${9+rnd(10)}s;animation-delay:-${rnd(15)}s`;document.body.append(e)}
+home();
+</script>
+</body>
+</html>
